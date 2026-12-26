@@ -1,0 +1,6 @@
+{
+  "name": "Enerzonic Power Solutions",
+  "description": "Renewable energy services and Grade-A LiFePO4 lithium battery solutions for homes, businesses, and industries across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
